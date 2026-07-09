@@ -1,0 +1,69 @@
+/* ===================================================================
+   RecipeFinder Design Tokens
+   Palette inspired by a spice pantry: saffron, herb green, tomato,
+   set against ink and a sage-tinted paper — not the generic
+   cream/terracotta AI-default.
+=================================================================== */
+
+:root {
+  /* Color: Light mode */
+  --color-ink: #1e2621;
+  --color-paper: #f5f7f0;
+  --color-paper-raised: #ffffff;
+  --color-saffron: #e8a33d;
+  --color-saffron-dark: #c9832a;
+  --color-herb: #4c7a50;
+  --color-herb-dark: #3a5f3d;
+  --color-tomato: #c1442e;
+  --color-tomato-dark: #a2371f;
+  --color-muted: #6b7368;
+  --color-border: rgba(30, 38, 33, 0.1);
+
+  --bg-primary: var(--color-paper);
+  --bg-surface: var(--color-paper-raised);
+  --bg-elevated: #ffffff;
+  --text-primary: var(--color-ink);
+  --text-secondary: var(--color-muted);
+  --text-inverse: #f5f7f0;
+  --accent-primary: var(--color-saffron);
+  --accent-primary-hover: var(--color-saffron-dark);
+  --accent-success: var(--color-herb);
+  --accent-danger: var(--color-tomato);
+  --border-color: var(--color-border);
+  --glass-bg: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.35);
+  --shadow-soft: 0 4px 20px rgba(30, 38, 33, 0.08);
+  --shadow-medium: 0 8px 30px rgba(30, 38, 33, 0.12);
+  --shadow-lift: 0 16px 40px rgba(30, 38, 33, 0.18);
+
+  /* Type */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.18s var(--ease-standard);
+  --transition-medium: 0.32s var(--ease-standard);
+}
+
+/* Color: Dark mode */
+[data-theme='dark'] {
+  --color-ink: #eef2ec;
+  --bg-primary: #141815;
+  --bg-surface: #1c211d;
+  --bg-elevated: #232921;
+  --text-primary: #eef2ec;
+  --text-secondary: #a5ada2;
+  --border-color: rgba(238, 242, 236, 0.1);
+  --glass-bg: rgba(35, 41, 33, 0.55);
+  --glass-border: rgba(238, 242, 236, 0.08);
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-medium: 0 8px 30px rgba(0, 0, 0, 0.45);
+  --shadow-lift: 0 16px 40px rgba(0, 0, 0, 0.55);
+}

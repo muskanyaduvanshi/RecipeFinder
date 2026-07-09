@@ -1,0 +1,20 @@
+{
+  "name": "recipefinder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RecipeFinder — full-stack MERN recipe discovery and sharing application",
+  "scripts": {
+    "install:backend": "npm install --prefix backend",
+    "install:client": "npm install --prefix client",
+    "install:all": "npm run install:backend && npm run install:client",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:client": "npm run dev --prefix client",
+    "dev": "concurrently -n BACKEND,CLIENT -c blue,green \"npm run dev:backend\" \"npm run dev:client\"",
+    "seed": "node backend/seeder.js",
+    "seed:destroy": "node backend/seeder.js -d",
+    "build:client": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
